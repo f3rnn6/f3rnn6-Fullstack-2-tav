@@ -1,0 +1,261 @@
+/* Pastelería - tema pastel (notorio pero elegante) */
+
+:root{
+  --bg: #fff3f7;        /* fondo rosado muy suave */
+  --surface: #ffffff;   /* tarjetas */
+  --brand: #c06c84;     /* rosa pastel fuerte */
+  --brand2: #6c5b7b;    /* morado suave */
+  --text: #2b2b2b;
+}
+
+body{
+  background: var(--bg) !important;
+  color: var(--text);
+}
+body{
+  background-color: #f5e1e1 !important ;
+}
+
+/* Fondo pastel para páginas que usen la clase */
+.pastel-bg{
+  background-color: #f5e1e1 !important; /* rosado crema */
+}
+
+/* Navbar (usa la clase navbar-pastel en el nav) */
+.navbar-pastel{
+  background: linear-gradient(90deg, var(--brand), var(--brand2)) !important;
+}
+.navbar-pastel .navbar-brand,
+.navbar-pastel .nav-link{
+  color: #fff !important;
+}
+.navbar-pastel .nav-link.active{
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+.navbar-pastel .nav-link:hover{
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  opacity: .95;
+}
+
+/* Importante: icono del botón hamburguesa visible en navbar oscuro */
+.navbar-pastel .navbar-toggler{
+  border-color: rgba(255,255,255,.45) !important;
+}
+.navbar-pastel .navbar-toggler-icon{
+  filter: invert(1);
+}
+
+/* Botones */
+.btn-primary{
+  background-color: var(--brand) !important;
+  border: none !important;
+}
+.btn-primary:hover{
+  filter: brightness(.97);
+}
+
+/* Cards (para que se note) */
+.card{
+  background: var(--surface) !important;
+  border: 1px solid #00000010 !important;
+  border-radius: 16px;
+  box-shadow: 0 10px 24px #0000000f;
+  overflow: hidden; /* para que la imagen respete bordes redondeados */
+}
+
+/* Marco del carrusel */
+.carousel-pasteleria{
+  height: 380px;              /* ALTURA FIJA */
+  overflow: hidden;           /* recorte limpio */
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(0,0,0,.12);
+}
+
+/* Imágenes del carrusel */
+.carousel-pasteleria img{
+  height: 380px;              /* MISMA altura */
+  object-fit: cover;          /* recorta sin deformar */
+  object-position: center;    /* centra la imagen */
+}
+
+@media (max-width: 768px){
+  .carousel-pasteleria,
+  .carousel-pasteleria img{
+    height: 240px;
+  }
+}
+
+/* Botón "Ver más" (mismo estilo que navbar) */
+.btn-vermas{
+  background: linear-gradient(90deg, #c06c84, #6c5b7b);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  padding: .6rem 1rem;
+  font-weight: 600;
+  transition: transform .15s ease, filter .15s ease, box-shadow .15s ease;
+}
+.btn-vermas:hover{
+  filter: brightness(.97);
+  transform: translateY(-1px);
+  color: #fff;
+}
+.btn-vermas:active{
+  transform: translateY(0);
+}
+
+/* Quitar el borde azul al enfocar (si no lo quieres) */
+.btn-vermas:focus,
+.btn-vermas:focus-visible{
+  outline: none;
+  box-shadow: 0 0 0 .2rem rgba(192, 108, 132, .35);
+}
+
+.pastel-bg{
+  background-color: #f5e1e1 !important;/* rosado crema */
+}
+
+/* Fondo pastel fuerte para el bloque del carrusel */
+.pastel-surface{
+  background-color: #c06c84;
+}
+
+/* Bloque principal (lo usas en Pasteleria.html y te recomiendo usarlo en Productos.html) */
+.main-pastel{
+  background-color: #f0d6de;
+  border-radius: 25px;
+}
+
+/* Botón Buscar (blanco) */
+.btn-search{
+  background-color: transparent;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+  font-weight: 600;
+}
+.btn-search:hover{
+  background-color: #ffffff;
+  color: #c06c84;
+}
+
+/* ===== PRODUCTOS ===== */
+
+/* Enmarca las imágenes: mismo alto y recorte sin deformar */
+.product-img{
+  height: 210px;     /* similar al look de Pasteleria */
+  width: 100%;
+  object-fit: cover;
+  display: block;
+  background: #f7d9db; /* se ve el espacio si no pones imagen aún */
+}
+
+/* Modales con look más suave */
+.modal-content{
+  border-radius: 18px;
+  box-shadow: 0 18px 40px rgba(0,0,0,.18);
+}
+.modal-body h3{
+  letter-spacing: .2px;
+}
+
+/*NUEVO
+
+/* Fondo pastel para toda la página */
+.pastel-bg {
+  background-color: #f7d9db; /* Un tono suave para el fondo */
+}
+
+/* Estilo de los botones */
+.btn-pastel {
+  background-color: #f1c6d9;  /* Color pastel que puede ser similar al de tu página */
+  border: 2px solid #d1a1c3;  /* Borde del mismo color que el fondo pastel */
+  color: #6c4a75; /* Un color suave para el texto */
+}
+
+.btn-pastel:hover {
+  background-color: #e2a9bc;  /* Efecto hover con un tono más fuerte */
+  border-color: #c78ba1;  /* Borde al pasar el mouse */
+  color: #fff; /* Color blanco al hacer hover */
+}
+
+/* Ajuste para el icono del contacto */
+.contact-icon {
+  font-size: 3rem;
+  color: #6c4a75;
+}
+
+/* Estilo de la tarjeta de contacto */
+.contact-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilo de los enlaces en el pie de página */
+.link-soft {
+  color: #6c4a75; /* Color de texto suave */
+}
+
+.link-soft:hover {
+  color: #e2a9bc; /* Color al hacer hover */
+  text-decoration: underline;
+}
+
+
+/* NUEVO cards*/
+
+/* 1. Fondo de la página (estilo suave para resaltar cards) */
+body {
+  background-color: #f7d9db; 
+}
+
+/* 2. Estilo del Precio (El azul de tu imagen) */
+.card-text b {
+  color: #1e7dff; /* Azul vibrante de la referencia */
+  font-size: 1.2rem;
+  display: block;
+  margin-bottom: 10px;
+}
+
+/* 3. Apartado de Filtro "Ordenar por" */
+.form-label {
+  color: #c06c84;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+#ordenar-precio {
+  border: 2px solid #c06c84;
+  color: #c06c84;
+  border-radius: 8px;
+  padding: 8px;
+}
+
+/* 4. Estilo de las Cards */
+.card {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+  overflow: hidden; /* Para que las imágenes no se salgan de las esquinas redondeadas */
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+/* 5. Botón "Ver detalle" (Color #c06c84) */
+.btn-primary {
+  background-color: #c06c84 !important;
+  border: none !important;
+  padding: 10px;
+  font-weight: 600;
+  transition: opacity 0.3s;
+}
+
+.btn-primary:hover {
+  opacity: 0.85;
+}
